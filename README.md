@@ -1,10 +1,23 @@
-- 👋 Hi, I’m Ashrumochan Behera
-- 👀 I’m interested in Data Engineerig and Data Science best practices. Create data pipeline for businesss requirement and get insights from complex data structures.
-- 🌱 I’m currently learning Go Lang
-- 💞️ I’m looking to collaborate on Data Enginering, Python, Scala, Core Java.
-- 📫 you can reach me on erashru@gmail.com
+# Ashrumochan Behera
 
-<!---
-ashrumochan/ashrumochan is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Personal site for [ashrumochan.github.io](https://ashrumochan.github.io/) — Data Engineering Team Lead at IG Group.
+
+Static HTML, CSS, and JavaScript, hosted on GitHub Pages. No build step.
+
+## Local preview
+
+Open `index.html` in a browser, or from this folder:
+
+```bash
+python3 -m http.server 8080
+```
+
+Then visit `http://localhost:8080`.
+
+## Contents
+
+- `index.html` — one-page site
+- `styles.css` — editorial layout, light/dark theme
+- `script.js` — scroll spy, command palette (⌘K), medallion layers, theme
+- `Ashrumochan-Behera-Resume.pdf` — downloadable résumé
+- `favicon.svg`

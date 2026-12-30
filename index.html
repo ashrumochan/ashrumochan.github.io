@@ -1,241 +1,466 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script>document.documentElement.classList.add("js");</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0b1424">
-  <meta name="description" content="Ashrumochan Behera is a Lead Data Engineer building governed, high-scale GCP lakehouses and real-time data platforms.">
-  <title>Ashrumochan Behera — Lead Data Engineer</title>
+  <meta name="theme-color" content="#0b0a08">
+  <meta name="description" content="Ashrumochan Behera — Data Engineering Team Lead at IG Group. 11 years building cloud data platforms on GCP and AWS: lakehouses, streaming, governance, and teams.">
+  <meta name="author" content="Ashrumochan Behera">
+  <meta name="keywords" content="Data Engineering Team Lead, GCP, BigQuery, Kafka, Spark, dbt, lakehouse, Bangalore, IG Group">
+  <meta property="og:title" content="Ashrumochan Behera — Data Engineering Team Lead">
+  <meta property="og:description" content="11 years building cloud data platforms on GCP and AWS. Leading IG Group's central GCP lakehouse.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ashrumochan.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Ashrumochan Behera — Data Engineering Team Lead">
+  <meta name="twitter:description" content="11 years building cloud data platforms on GCP and AWS. Leading IG Group's central GCP lakehouse.">
+  <title>Ashrumochan Behera — Data Engineering Team Lead</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ashrumochan Behera",
+    "jobTitle": "Data Engineering Team Lead",
+    "worksFor": { "@type": "Organization", "name": "IG Group" },
+    "email": "mailto:erashru@gmail.com",
+    "url": "https://ashrumochan.github.io/",
+    "sameAs": ["https://linkedin.com/in/ashrumochan-behera", "https://github.com/ashrumochan"],
+    "address": { "@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN" }
+  }
+  </script>
 </head>
 <body>
-  <div class="noise" aria-hidden="true"></div>
-  <header class="nav">
-    <a class="brand" href="#top" aria-label="Back to top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="spot" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="nav" data-nav>
+    <a class="brand" href="#top">
       <span class="brand-mark">AB</span>
-      <span class="brand-name">Ashru<span>.</span></span>
+      <span class="brand-name">Ashrumochan</span>
     </a>
-    <nav class="nav-links" aria-label="Primary navigation">
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#about">About</a>
       <a href="#work">Work</a>
       <a href="#expertise">Expertise</a>
       <a href="#experience">Experience</a>
     </nav>
-    <a class="nav-contact" href="mailto:erashru@gmail.com">Let’s talk <span>↗</span></a>
+    <div class="nav-end">
+      <button class="icon-btn" type="button" data-palette-open title="Command palette (⌘K)" aria-label="Open command palette">⌘K</button>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle color theme">
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+      <a class="nav-resume" href="./Ashrumochan-Behera-Resume.pdf" download>Resume</a>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="hero-grid" aria-hidden="true"></div>
-      <div class="status-pill reveal">
-        <span class="status-dot"></span>
-        Building dependable data platforms
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#expertise">Expertise</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+    <a href="./Ashrumochan-Behera-Resume.pdf" download>Download resume</a>
+    <button type="button" data-theme-toggle>Toggle theme</button>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-meta reveal">
+        <p class="eyebrow">Data Engineering Team Lead <i></i> Bengaluru</p>
+        <p class="clock" data-clock>IST —</p>
       </div>
 
-      <div class="hero-copy">
-        <p class="eyebrow reveal">Lead Data Engineer <span>/</span> GCP lakehouse <span>/</span> Bengaluru</p>
-        <h1 class="hero-title reveal">
-          I lead teams building
-          <span class="title-accent">trusted data</span>
-          at scale.
-        </h1>
-        <p class="hero-description reveal">
-          11 years turning complex, high-volume data into governed platforms.
-          At IG Group, I lead six engineers building a central GCP lakehouse for
-          <strong>Finance, Marketing, and Data Science</strong>.
-        </p>
-        <div class="hero-actions reveal">
-          <a class="button button-primary" href="#work">Explore my work <span>↓</span></a>
-          <a class="button button-secondary" href="mailto:erashru@gmail.com">Start a conversation</a>
-          <a class="button button-secondary" href="https://linkedin.com/in/ashrumochan-behera" target="_blank" rel="noreferrer">Connect on LinkedIn <span>↗</span></a>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title reveal">
+            I lead the lakehouse<br>
+            behind a global<br>
+            <em>trading house.</em>
+          </h1>
+          <p class="hero-lede reveal">
+            Eleven years of real-world data problems.
+            <span>Streaming, governance, and production platforms.</span>
+          </p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary magnetic" href="#work">See the work</a>
+            <a class="btn btn-ghost" href="mailto:erashru@gmail.com">Write to me</a>
+          </div>
         </div>
-      </div>
 
-      <div class="hero-visual reveal" aria-label="Animated data pipeline visualization">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="pipeline-card">
-          <div class="pipeline-head">
-            <span>GCP LAKEHOUSE</span>
-            <span class="live-label"><i></i> platform overview</span>
+        <aside class="platform" aria-label="IG Group lakehouse, interactive">
+          <div class="platform-chrome">
+            <span>IG · Central GCP lakehouse</span>
+            <span class="live"><i></i><span class="live-text"> in production</span></span>
           </div>
-          <div class="pipeline-flow">
-            <div class="pipeline-node">
-              <span class="node-icon">≈</span>
-              <b>Kafka</b>
-              <small>100+ topics</small>
-            </div>
-            <div class="flow-line"><span></span></div>
-            <div class="pipeline-node core">
-              <span class="node-icon">✦</span>
-              <b>Data platform</b>
-              <small>Governed workloads</small>
-            </div>
-            <div class="flow-line"><span></span></div>
-            <div class="pipeline-node">
-              <span class="node-icon">◇</span>
-              <b>BigQuery</b>
-              <small>Analytics layer</small>
-            </div>
+          <div class="medallion" data-medallion>
+            <button class="layer" type="button" data-layer="source" aria-pressed="false">
+              <span class="layer-kicker">01</span>
+              <strong>Sources</strong>
+              <small>Kafka · SaaS · files</small>
+            </button>
+            <span class="pipe" aria-hidden="true"><i></i></span>
+            <button class="layer" type="button" data-layer="bronze" aria-pressed="false">
+              <span class="layer-kicker">02</span>
+              <strong>Bronze</strong>
+              <small>290+ TB staging</small>
+            </button>
+            <span class="pipe" aria-hidden="true"><i></i></span>
+            <button class="layer" type="button" data-layer="silver" aria-pressed="false">
+              <span class="layer-kicker">03</span>
+              <strong>Silver</strong>
+              <small>dbt · quality · PII</small>
+            </button>
+            <span class="pipe" aria-hidden="true"><i></i></span>
+            <button class="layer gold" type="button" data-layer="gold" aria-pressed="true">
+              <span class="layer-kicker">04</span>
+              <strong>Gold</strong>
+              <small>trusted products</small>
+            </button>
           </div>
-          <div class="pipeline-metrics">
-            <div><strong>~2 min</strong><span>ingestion latency</span></div>
-            <div><strong>250 GB</strong><span>approx. per day</span></div>
-            <div><strong>99.8%+</strong><span>reconciliation parity</span></div>
-          </div>
-        </div>
+          <p class="platform-note" data-layer-note>
+            Curated products for Finance, Marketing, and Data Science — trading positions, order history, pricing, and regulatory reports.
+          </p>
+          <dl class="platform-stats">
+            <div><dt>Ingest</dt><dd>~250 GB / day</dd></div>
+            <div><dt>Topics</dt><dd>100+ Kafka</dd></div>
+            <div><dt>Latency</dt><dd>~2 minutes</dd></div>
+          </dl>
+        </aside>
       </div>
     </section>
 
-    <section class="proof-strip" aria-label="Career highlights">
-      <div class="proof-item reveal"><strong>11<span>+</span></strong><p>Years in data engineering</p></div>
-      <div class="proof-item reveal"><strong>100<span>+</span></strong><p>Kafka topics across the platform</p></div>
-      <div class="proof-item reveal"><strong>6</strong><p>Data engineers led</p></div>
-      <div class="proof-item reveal"><strong>200<span>+</span></strong><p>Merged MRs across 30+ repos last year</p></div>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>GCP</span><span>BigQuery</span><span>Apache Spark</span><span>Kafka</span><span>Confluent Cloud</span><span>dbt</span><span>Airflow</span><span>Dataproc</span><span>Terraform</span><span>Dataplex</span><span>Snowflake</span><span>AWS</span><span>Java</span><span>Python</span><span>Scala</span><span>SQL</span>
+        <span>GCP</span><span>BigQuery</span><span>Apache Spark</span><span>Kafka</span><span>Confluent Cloud</span><span>dbt</span><span>Airflow</span><span>Dataproc</span><span>Terraform</span><span>Dataplex</span><span>Snowflake</span><span>AWS</span><span>Java</span><span>Python</span><span>Scala</span><span>SQL</span>
+      </div>
+    </div>
+
+    <section class="section about" id="about">
+      <div class="section-head reveal">
+        <p class="kicker">01 — About</p>
+        <h2>A team lead who still cares about the messy parts.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p>
+            I’m Ashrumochan — Ashru, if we’ve spoken. I lead a team of six data engineers at
+            <strong>IG Group</strong>, running the central GCP lakehouse that takes in about
+            250&nbsp;GB a day from 100+ Kafka topics.
+          </p>
+          <p>
+            I am drawn to the problems that do not fit a slide: a consumer-group rebalance
+            that was duplicating loads, a PII column that slipped classification, a warehouse
+            that did not quite match BigQuery. Those are the moments platforms become trustworthy.
+          </p>
+          <p>
+            Before IG I built streaming platforms and lakes at Publicis Sapient, claims analytics
+            on AWS for healthcare, and near-real-time offer engines for ICICI Bank. The thread
+            is the same: make complex data usable, governed, and quiet in production.
+          </p>
+        </div>
+        <ul class="about-facts reveal">
+          <li><span>Based</span><b>Bengaluru, India</b></li>
+          <li><span>Role</span><b>Data Engineering Team Lead</b></li>
+          <li><span>Focus</span><b>Lakehouse, streaming, PII governance</b></li>
+          <li><span>Certified</span><b>GCP Professional Data Engineer · SnowPro Core</b></li>
+          <li><span>Education</span><b>B.Tech, Computer Science — NIST University</b></li>
+        </ul>
+      </div>
     </section>
 
-    <section class="certification-band" aria-label="Professional certifications">
-      <p class="section-kicker">Credentials</p>
-      <article class="certification-item reveal">
-        <span class="certification-mark" aria-hidden="true">GCP</span>
-        <div><h2>Google Cloud Professional Data Engineer</h2><p>Professional certification</p></div>
+    <section class="stats" aria-label="Selected figures">
+      <article class="stat reveal">
+        <strong data-count="11" data-suffix="+">0</strong>
+        <span>Years in data engineering</span>
       </article>
-      <article class="certification-item reveal">
-        <span class="certification-mark snowflake" aria-hidden="true">SP</span>
-        <div><h2>SnowPro Core</h2><p>Snowflake certification</p></div>
+      <article class="stat reveal">
+        <strong data-count="290" data-suffix="+ TB">0</strong>
+        <span>Lakehouse staging layer</span>
+      </article>
+      <article class="stat reveal">
+        <strong data-count="400" data-suffix="B">0</strong>
+        <span>Rows in staging</span>
+      </article>
+      <article class="stat reveal">
+        <strong data-count="6">0</strong>
+        <span>Engineers on the team</span>
       </article>
     </section>
 
-    <section class="work-section" id="work">
-      <div class="section-heading reveal">
-        <p class="section-kicker">01 / Selected impact</p>
-        <h2>Systems built for scale,<br><span>trust, and speed.</span></h2>
+    <section class="section work" id="work">
+      <div class="section-head reveal">
+        <p class="kicker">02 — Selected work</p>
+        <h2>Platforms built for scale, trust, and speed.</h2>
       </div>
 
-      <article class="project-card project-featured reveal">
-        <div class="project-meta">
-          <span>GCP · Lakehouse · Streaming · Governance</span>
-          <span>IG Group · 2021—Present</span>
-        </div>
-        <h3>A governed lakehouse for the business</h3>
-        <p>Leading six engineers on a central GCP platform serving Finance, Marketing, and Data Science. It processes 100+ Kafka topics at about 250 GB/day, with a staging layer holding 290+ TB and roughly 400 billion rows. Modernized on-prem Kafka to Confluent Cloud, built a Spark-on-Dataproc Serverless framework, and delivered BigQuery/dbt models, daily Composer/Airflow workloads, and Cloud Run services.</p>
-        <div class="project-bottom">
-          <div class="impact-stats">
-            <div><strong>15–20 min → ~2 min</strong><span>Kafka-to-BigQuery ingestion</span></div>
-            <div><strong>99.8%+</strong><span>reconciliation parity</span></div>
-            <div><strong>200+ MRs</strong><span>across 30+ repos in the past year</span></div>
+      <ol class="work-list">
+        <li class="work-item featured reveal">
+          <div class="work-meta">
+            <span>01</span>
+            <span>IG Group · 2021 — Present</span>
+            <span>GCP · Streaming · Governance</span>
           </div>
-          <div class="tech-stack">
-            <span>BigQuery</span><span>dbt</span><span>Dataplex</span><span>Composer</span>
+          <h3>Enterprise medallion lakehouse</h3>
+          <p>
+            IG’s central data platform: 100+ Kafka topics into BigQuery with Spark,
+            silver-layer dbt for trading data, and Dataplex quality at the bronze-to-silver step.
+            Staging holds 290+&nbsp;TB — about 400 billion rows — at nearly 4× the 2022 ingest rate.
+          </p>
+          <ul class="work-points">
+            <li>Moved Kafka workloads from on-prem to Confluent Cloud with a dual-read schema-registry library so producers could switch without breaking ingestion.</li>
+            <li>Stopped a consumer-group rebalance storm that was duplicating loads; end-to-end latency fell from 15–20 minutes to about 2.</li>
+            <li>Automated PII tagging: Schema Registry flags become BigQuery policy tags at table creation and on schema change, with drift alerts.</li>
+            <li>Reconciled a legacy warehouse against BigQuery across ~2,800 trading accounts to 99.8%+ parity.</li>
+          </ul>
+          <div class="tags">
+            <span>Dataproc Serverless</span><span>dbt</span><span>BigQuery</span><span>Confluent</span><span>Dataplex</span><span>Terraform</span>
           </div>
-        </div>
-      </article>
+        </li>
 
-      <div class="project-grid">
-        <article class="project-card project-small reveal">
-          <div class="project-meta"><span>Streaming · GCP</span><span>Publicis Sapient</span></div>
-          <div class="project-index">02</div>
-          <h3>Real-time customer platform</h3>
-          <p>Built a customer data platform joining seven business units; supported 2TB+ of daily Snowflake streaming at under 10 seconds latency and 99.5% uptime. Automated 85% of manual processes.</p>
-          <div class="project-tags"><span>Snowflake</span><span>Streaming</span><span>Airflow</span></div>
-        </article>
-        <article class="project-card project-small reveal">
-          <div class="project-meta"><span>Validation · AWS</span><span>Tetrasoft</span></div>
-          <div class="project-index">03</div>
-          <h3>Healthcare data intelligence</h3>
-          <p>Delivered an AWS, EMR, and Spark claims pipeline that made validation 10× faster while reducing effort by 60%.</p>
-          <div class="project-tags"><span>EMR</span><span>Spark</span><span>Scala</span></div>
-        </article>
-        <article class="project-card project-small reveal">
-          <div class="project-meta"><span>Analytics · Vertica · NLP</span><span>Aptus Data Labs</span></div>
-          <div class="project-index">04</div>
-          <h3>Near-real-time business analytics</h3>
-          <p>Built ICICI analytics and NLP solutions, ingested 7TB+ into Vertica, and accelerated reporting by 70%.</p>
-          <div class="project-tags"><span>Vertica</span><span>Java</span><span>NLP</span></div>
-        </article>
-      </div>
+        <li class="work-item reveal">
+          <div class="work-meta">
+            <span>02</span>
+            <span>Publicis Sapient · 2020 — 2021</span>
+            <span>Streaming · GCP · Snowflake</span>
+          </div>
+          <h3>Real-time customer data platform</h3>
+          <p>
+            Unified seven business units into BigQuery and streamed 2&nbsp;TB+ a day from blob storage
+            into Snowflake at 99.5% uptime and sub-10-second latency. Automated 85% of manual data processes
+            with Dataflow, BigQuery, and Airflow, and stood up a containerized enterprise lake with Terraform and GitLab CI.
+          </p>
+          <div class="tags">
+            <span>Apache Beam</span><span>Dataflow</span><span>Snowflake</span><span>Airflow</span>
+          </div>
+        </li>
+
+        <li class="work-item reveal">
+          <div class="work-meta">
+            <span>03</span>
+            <span>Tetrasoft · 2019 — 2020</span>
+            <span>AWS · Healthcare</span>
+          </div>
+          <h3>Claims analytics on EMR</h3>
+          <p>
+            Scala/Spark pipelines on EMR, Lambda, and Step Functions for Anthem’s pharmacy benefit
+            business — tracking spend, processed, and rejected claims. A config-driven PySpark
+            validation framework ran about 10× faster than Hive checks and cut testing effort by 60%.
+          </p>
+          <div class="tags">
+            <span>EMR</span><span>Spark</span><span>Scala</span><span>Elasticsearch</span>
+          </div>
+        </li>
+
+        <li class="work-item reveal">
+          <div class="work-meta">
+            <span>04</span>
+            <span>Aptus Data Labs · 2015 — 2019</span>
+            <span>Banking · ML · Vertica</span>
+          </div>
+          <h3>AMAZE for ICICI Bank</h3>
+          <p>
+            Near-real-time transaction analysis on Vertica with Python classification and fuzzy matching,
+            feeding pre-qualified offers in the iMobile app. Also an NLP pipeline over 200 news sites for
+            relationship managers, a Java ingest framework that loaded 7&nbsp;TB+ into Vertica, and Spark
+            reporting that cut turnaround by 70%.
+          </p>
+          <div class="tags">
+            <span>Vertica</span><span>Python</span><span>Java</span><span>Spark</span>
+          </div>
+        </li>
+      </ol>
     </section>
 
-    <section class="expertise-section" id="expertise">
-      <div class="section-heading reveal">
-        <p class="section-kicker">02 / Technical range</p>
-        <h2>From infrastructure to<br><span>insight.</span></h2>
+    <section class="section expertise" id="expertise">
+      <div class="section-head reveal">
+        <p class="kicker">03 — Expertise</p>
+        <h2>From infrastructure to insight.</h2>
       </div>
       <div class="expertise-list">
         <article class="expertise-row reveal">
-          <span class="expertise-num">01</span>
+          <span>01</span>
           <h3>Platform engineering</h3>
-          <p>GCP lakehouse architecture, repeatable infrastructure, and production services built for reliable delivery.</p>
-          <div class="skill-pills"><span>GCP</span><span>BigQuery</span><span>Dataproc Serverless</span><span>Cloud Run</span><span>AWS</span><span>Snowflake</span><span>Vertica</span><span>Terraform</span><span>Docker</span><span>API Gateway</span></div>
+          <p>Lakehouse architecture, config-driven Spark ETL, Cloud Run services, and Terraform-managed GCP — VPC-SC, IAM conditions, API Gateway, PAM.</p>
+          <div class="tags"><span>GCP</span><span>AWS</span><span>Terraform</span><span>Docker</span></div>
         </article>
         <article class="expertise-row reveal">
-          <span class="expertise-num">02</span>
-          <h3>Data &amp; streaming</h3>
-          <p>Kafka-to-BigQuery streaming, dbt models, daily orchestration, and reusable distributed processing frameworks.</p>
-          <div class="skill-pills"><span>Kafka</span><span>Confluent Cloud</span><span>Spark</span><span>dbt</span><span>Airflow</span><span>Composer</span><span>Beam</span><span>Dataflow</span><span>Java</span><span>Python</span><span>Scala</span><span>SQL</span></div>
+          <span>02</span>
+          <h3>Streaming &amp; modeling</h3>
+          <p>CDC and event-driven ingestion on Kafka / Confluent Cloud, Spark on Dataproc Serverless, dbt silver layers, Airflow / Cloud Composer, dimensional models.</p>
+          <div class="tags"><span>Spark</span><span>Kafka</span><span>dbt</span><span>Airflow</span></div>
         </article>
         <article class="expertise-row reveal">
-          <span class="expertise-num">03</span>
+          <span>03</span>
           <h3>Governance &amp; compliance</h3>
-          <p>Automated PII tagging, Dataplex data quality, KYC controls, and secure access patterns for regulated data.</p>
-          <div class="skill-pills"><span>Dataplex</span><span>PII governance</span><span>AML/KYC</span><span>PCI</span><span>VPC Service Controls</span><span>IAM conditions</span><span>PAM</span></div>
+          <p>PII classification and BigQuery policy tags, column-level encryption with Tink, Dataplex quality, AML/KYC monitoring, PCI, schema-registry governance.</p>
+          <div class="tags"><span>Dataplex</span><span>PCI</span><span>AML/KYC</span><span>PII</span></div>
         </article>
         <article class="expertise-row reveal">
-          <span class="expertise-num">04</span>
+          <span>04</span>
           <h3>Engineering leadership</h3>
-          <p>Leading a six-person team and driving engineering quality through hands-on delivery and cross-repository collaboration.</p>
-          <div class="skill-pills"><span>Team leadership</span><span>Mentoring</span><span>200+ merged MRs</span><span>30+ repositories</span><span>GitLab CI/CD</span></div>
+          <p>Hiring through technical and behavioral interviews, 1:1s, MR review across 30+ repositories, and stakeholder work with Finance, Marketing, and Data Science.</p>
+          <div class="tags"><span>Hiring</span><span>Mentoring</span><span>Code review</span><span>Stakeholders</span></div>
         </article>
       </div>
     </section>
 
-    <section class="experience-section" id="experience">
-      <div class="section-heading reveal">
-        <p class="section-kicker">03 / Experience</p>
-        <h2>A decade of turning<br><span>complexity into clarity.</span></h2>
+    <section class="section experience" id="experience">
+      <div class="section-head reveal">
+        <p class="kicker">04 — Experience</p>
+        <h2>A decade of turning complexity into clarity.</h2>
       </div>
       <div class="timeline">
-        <article class="timeline-item reveal">
-          <time>2021 — Present</time>
-          <div><h3>IG Group</h3><p>Lead Data Engineer · GCP lakehouse and platform leadership</p></div>
-          <span>GCP · Lakehouse · Leadership</span>
+        <article class="job open" data-job>
+          <button class="job-toggle" type="button" aria-expanded="true">
+            <time>Dec 2021 — Present</time>
+            <div>
+              <h3>IG Group</h3>
+              <p>Data Engineering Team Lead</p>
+            </div>
+            <span class="job-hint">GCP · Lakehouse · Leadership</span>
+            <span class="chevron" aria-hidden="true"></span>
+          </button>
+          <div class="job-body">
+            <ul>
+              <li>Lead six data engineers on IG’s central GCP platform — Kafka, SaaS, and file sources serving Finance, Marketing, and Data Science.</li>
+              <li>Run a medallion lakehouse streaming 100+ Kafka topics into BigQuery with Spark; staging holds 290+ TB and takes in ~250 GB a day.</li>
+              <li>200+ merged merge requests across 30+ repositories in the past year; hire, 1:1, and review across the team.</li>
+              <li>Lead silver-layer dbt on BigQuery (positions, orders, pricing) and daily Composer workloads including marketing touchpoints and regulatory reports.</li>
+              <li>Own Terraform-managed GCP infrastructure and CI/CD; rolled out PAM entitlements to remove standing admin access.</li>
+            </ul>
+          </div>
         </article>
-        <article class="timeline-item reveal">
-          <time>2020 — 2021</time>
-          <div><h3>Publicis Sapient</h3><p>Senior Data Engineer · Snowflake streaming and customer data platform</p></div>
-          <span>GCP · Streaming · Snowflake</span>
+        <article class="job" data-job>
+          <button class="job-toggle" type="button" aria-expanded="false">
+            <time>Feb 2020 — Dec 2021</time>
+            <div>
+              <h3>Publicis Sapient</h3>
+              <p>Senior Data Engineer</p>
+            </div>
+            <span class="job-hint">GCP · Streaming · Snowflake</span>
+            <span class="chevron" aria-hidden="true"></span>
+          </button>
+          <div class="job-body">
+            <ul>
+              <li>Real-time pipelines loading 2 TB+ daily from blob storage into Snowflake — 99.5% uptime, sub-10-second latency.</li>
+              <li>Customer Data Platform integrating seven business units into BigQuery, cutting data access from hours to minutes.</li>
+              <li>Dataflow, BigQuery, and Airflow automation covering 85% of previously manual processes; Docker + Terraform + GitLab CI for a South American retail lake.</li>
+            </ul>
+          </div>
         </article>
-        <article class="timeline-item reveal">
-          <time>2019 — 2020</time>
-          <div><h3>Tetrasoft Inc</h3><p>Senior Data Engineer · AWS, EMR, Spark, healthcare claims</p></div>
-          <span>AWS · Spark · Healthcare</span>
+        <article class="job" data-job>
+          <button class="job-toggle" type="button" aria-expanded="false">
+            <time>Feb 2019 — Feb 2020</time>
+            <div>
+              <h3>Tetrasoft Inc</h3>
+              <p>Senior Data Engineer</p>
+            </div>
+            <span class="job-hint">AWS · Spark · Healthcare</span>
+            <span class="chevron" aria-hidden="true"></span>
+          </button>
+          <div class="job-body">
+            <ul>
+              <li>Scala/Spark claims analytics on EMR, Lambda, and Step Functions for Anthem’s pharmacy benefit management business.</li>
+              <li>Config-driven PySpark validation framework (JSON-defined tests, sources, targets) — ~10× faster than Hive, 60% less testing effort.</li>
+              <li>Generic Spark ingestion into Elasticsearch, including standing up and operating the cluster on AWS.</li>
+            </ul>
+          </div>
         </article>
-        <article class="timeline-item reveal">
-          <time>2015 — 2019</time>
-          <div><h3>Aptus Data Labs</h3><p>Junior Developer → Senior Data Engineer · ICICI analytics, Vertica, NLP</p></div>
-          <span>Java · Vertica · Spark · ML</span>
+        <article class="job" data-job>
+          <button class="job-toggle" type="button" aria-expanded="false">
+            <time>Jul 2015 — Feb 2019</time>
+            <div>
+              <h3>Aptus Data Labs</h3>
+              <p>Junior Developer → Senior Data Engineer</p>
+            </div>
+            <span class="job-hint">Java · Vertica · Spark · ML</span>
+            <span class="chevron" aria-hidden="true"></span>
+          </button>
+          <div class="job-body">
+            <ul>
+              <li>Designed and built AMAZE for ICICI Bank: near-real-time transaction analysis on Vertica with Python ML for pre-qualified iMobile offers.</li>
+              <li>NLP pipeline over 200 websites, classifying and scoring sentiment for relationship managers.</li>
+              <li>Java ingestion of 7 TB+ into Vertica; Spark BAU reporting that cut turnaround 70%; led small teams and mentored juniors.</li>
+            </ul>
+          </div>
         </article>
       </div>
     </section>
 
-    <section class="cta-section">
-      <div class="cta-orbit" aria-hidden="true"></div>
-      <p class="section-kicker reveal">Have a complex data challenge?</p>
-      <h2 class="reveal">Let’s build something<br><span>that scales.</span></h2>
-      <a class="button button-primary reveal" href="mailto:erashru@gmail.com">Start a conversation <span>↗</span></a>
+    <section class="section creds" id="credentials">
+      <div class="section-head reveal">
+        <p class="kicker">05 — Credentials</p>
+        <h2>Paper that matches the work.</h2>
+      </div>
+      <div class="cred-grid">
+        <article class="cred reveal">
+          <span class="cred-mark">GCP</span>
+          <div>
+            <h3>Professional Data Engineer</h3>
+            <p>Google Cloud</p>
+          </div>
+        </article>
+        <article class="cred reveal">
+          <span class="cred-mark snow">SP</span>
+          <div>
+            <h3>SnowPro Core</h3>
+            <p>Snowflake</p>
+          </div>
+        </article>
+        <article class="cred reveal">
+          <span class="cred-mark">B.Tech</span>
+          <div>
+            <h3>Computer Science &amp; Engineering</h3>
+            <p>NIST University · 2012 — 2015</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="kicker reveal">Have a real data problem?</p>
+      <h2 class="reveal">Let’s talk about the system, not the slide.</h2>
+      <p class="contact-copy reveal">
+        I am most useful on lakehouse design, streaming ingestion, PII governance, and building
+        teams that can own the platform. Bengaluru, remote-friendly conversations.
+      </p>
+      <div class="contact-row reveal">
+        <a class="btn btn-primary magnetic" href="mailto:erashru@gmail.com">erashru@gmail.com</a>
+        <button class="btn btn-ghost" type="button" data-copy-email>Copy email</button>
+        <a class="btn btn-ghost" href="https://linkedin.com/in/ashrumochan-behera" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+      </div>
     </section>
   </main>
 
   <footer>
-    <a class="brand" href="#top"><span class="brand-mark">AB</span><span class="brand-name">Ashru<span>.</span></span></a>
-    <p>© 2026 Ashrumochan Behera</p>
+    <a class="brand" href="#top"><span class="brand-mark">AB</span><span class="brand-name">Ashrumochan</span></a>
+    <p>© <span data-year>2026</span> Ashrumochan Behera · Bengaluru</p>
     <div class="footer-links">
-      <a href="https://linkedin.com/in/ashrumochan-behera" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-      <a href="mailto:erashru@gmail.com">Email ↗</a>
+      <a href="https://linkedin.com/in/ashrumochan-behera" target="_blank" rel="noreferrer">LinkedIn</a>
+      <a href="https://github.com/ashrumochan" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="./Ashrumochan-Behera-Resume.pdf" download>Resume</a>
     </div>
   </footer>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <dialog class="palette" data-palette aria-label="Command palette">
+    <input type="search" placeholder="Jump to a section, copy email, open LinkedIn…" data-palette-input aria-label="Search commands">
+    <ul data-palette-list></ul>
+    <p class="palette-hint">↑↓ to move · Enter to run · Esc to close</p>
+  </dialog>
 
   <script src="./script.js"></script>
 </body>
